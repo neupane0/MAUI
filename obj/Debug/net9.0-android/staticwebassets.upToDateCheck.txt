@@ -1,0 +1,10 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html
+wwwroot\images\College.jpg
+wwwroot\images\student1.jpg
+C:\Users\bhand\source\repos\MauiApp2\MauiApp2\wwwroot\css\app.css
+C:\Users\bhand\source\repos\MauiApp2\MauiApp2\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Users\bhand\source\repos\MauiApp2\MauiApp2\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Users\bhand\source\repos\MauiApp2\MauiApp2\wwwroot\index.html
